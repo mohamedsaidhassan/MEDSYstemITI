@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Application/" />
+  <Folder Name="/Domain/">
+    <Project Path="Domain/Domain.csproj" />
+  </Folder>
+  <Folder Name="/infrastructure/">
+    <Project Path="Infrastructure/Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/presentaionAPI/" />
+  <Project Path="MEDSYstemITI/MEDSYstemITI.csproj" />
+</Solution>
